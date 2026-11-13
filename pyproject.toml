@@ -1,25 +1,7 @@
 [project]
-name = "Econometrics"
-version = "2025.11.11"
-requires-python = ">=3.12"
+name = "joy-of-econometrics"
+version = "2026.11.10"
+requires-python = "==3.*"
 dependencies = [
-  "numpy",
-  "pandas",
-  "statsmodels",
-  "arch",
-  "matplotlib",
-  "jupyterlab",
-  "seaborn",
-  "ipython",
-  "scipy",
-  "openpyxl",
-  "xlrd",
-  "yatg",
-  "stargazer",
-  "pygments",
-  "latexminted",
-  "scikit-learn",
-  "pmdarima",
-  "linearmodels",
-  "py4etrics",
+  "tomlkit",
 ]

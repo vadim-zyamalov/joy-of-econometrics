@@ -1,1 +1,4 @@
 **/.Rhistory
+.venv
+pyproject.toml
+uv.lock
