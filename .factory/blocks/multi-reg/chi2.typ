@@ -1,4 +1,4 @@
-#set document(title: [Распределение ми-квадрат])
+#set document(title: [Распределение хи-квадрат])
 #import "@local/neat-document:0.1.0": *
 #import "@preview/theorion:0.6.0": *
 #show: neat-document

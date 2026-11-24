@@ -4,28 +4,28 @@ bibliography = "bibliography.bib"
 blocks = [
   [
     "Оценки и гипотезы",
-    "gp-estimates.typ",
-    ["Тестирование гипотез", "gp-hypotheses.typ"],
-    ["Размер и мощность", "gp-hypotheses-power.typ"],
-    ["Примеры тестов", "gp-hypotheses-example.typ"],
+    "intro/estimates.typ",
+    ["Тестирование гипотез", "intro/hypotheses.typ"],
+    ["Размер и мощность", "intro/hypotheses-power.typ"],
+    ["Примеры тестов", "intro/hypotheses-example.typ"],
   ],
   [
     "Парная линейная регрессия",
-    "cs-pair.typ",
-    "cs-pair-ols.typ",
-    ["Критерии качества", "cs-pair-metrics.typ"],
-    ["Тестирование гипотез", "cs-pair-hypotheses.typ"],
-    ["Нарушение 1 предпосылки", "cs-gm-violation-1.typ"],
+    "pair-reg/intro.typ",
+    "pair-reg/ols.typ",
+    ["Критерии качества", "pair-reg/metrics.typ"],
+    ["Тестирование гипотез", "pair-reg/hypotheses.typ"],
+    ["Нарушение 1 предпосылки", "gauss-markov/violation-1.typ"],
   ],
   [
     "Множественная линейная регрессия",
-    "cs-multi-ols.typ",
-    ["Критерии качества", "cs-multi-metrics.typ"],
-    ["Тестирование гипотез", "cs-multi-hypotheses.typ"],
-    ["Нарушение 4 предпосылки", "cs-gm-violation-4.typ"],
+    "multi-reg/ols.typ",
+    ["Критерии качества", "multi-reg/metrics.typ"],
+    ["Тестирование гипотез", "multi-reg/hypotheses.typ"],
+    ["Нарушение 4 предпосылки", "gauss-markov/violation-4.typ"],
   ],
 ]
-appendix = [["Распределение хи-квадрат", "other-chi2.typ"]]
+appendix = [["Распределение хи-квадрат", "multi-reg/chi2.typ"]]
 
 [Lecture-2]
 name = "Нарушения предпосылок классической модели"
@@ -33,29 +33,29 @@ bibliography = "bibliography.bib"
 blocks = [
   [
     "Теорема Гаусса-Маркова",
-    ["Парная регрессия", "cs-pair-gauss-markov.typ"],
-    ["Множественная регрессия", "cs-multi-gauss-markov.typ"],
+    ["Парная регрессия", "gauss-markov/proof-pair.typ"],
+    ["Множественная регрессия", "gauss-markov/proof-multi.typ"],
   ],
-  ["Нарушение 1 условия", "cs-gm-violation-1.typ"],
-  ["Нарушение 2 условия", "cs-gm-violation-2.typ"],
-  ["Нарушение 3 условия", "cs-gm-violation-3.typ"],
-  ["Нарушение 4 условия", "cs-gm-violation-4.typ"],
+  ["Нарушение 1 условия", "gauss-markov/violation-1.typ"],
+  ["Нарушение 2 условия", "gauss-markov/violation-2.typ"],
+  ["Нарушение 3 условия", "gauss-markov/violation-3.typ"],
+  ["Нарушение 4 условия", "gauss-markov/violation-4.typ"],
 ]
 appendix = [
-  ["Регрессия по частям", "other-partial-regression.typ"],
-  ["Вывод формулы для VIF", "other-vif.typ"],
-  ["Вывод формул для процедуры Кохрейна-Оркатта", "other-cochrane-orcutt.typ"],
+  ["Регрессия по частям", "multi-reg/partial-regression.typ"],
+  ["Вывод формулы для VIF", "gauss-markov/vif.typ"],
+  ["Вывод формул для процедуры Кохрейна-Оркатта", "gauss-markov/cochrane-orcutt.typ"],
 ]
 
 [Lecture-3]
 name = "Контрольные и инструментальные переменные"
 bibliography = "bibliography.bib"
 blocks = [
-  ["Контрольные переменные", "cs-multi-controls.typ"],
+  ["Контрольные переменные", "multi-reg/controls.typ"],
   [
     "Инструментальные переменные",
-    "cs-instrumental.typ",
-    "cs-instrumental-tests.typ",
+    "multi-reg/instrumental.typ",
+    "multi-reg/instrumental-tests.typ",
   ]
 ]
 
@@ -65,92 +65,92 @@ bibliography = "bibliography.bib"
 blocks = [
   [
     "Бинарные модели",
-    ["Линейная модель вероятности", "bin-linear.typ"],
+    ["Линейная модель вероятности", "binary/linear.typ"],
     [
       "Пробит, логит, гомпит",
-      "bin-probit.typ",
-      ["Критерии качества", "bin-r2.typ"],
+      "binary/probit.typ",
+      ["Критерии качества", "binary/r2.typ"],
     ],
   ],
   [
     "Модели множественного выбора",
-    ["Порядковые модели", "bin-ordered.typ"],
-    ["Мультиномиальные модели", "bin-multinomial.typ"],
+    ["Порядковые модели", "binary/ordered.typ"],
+    ["Мультиномиальные модели", "binary/multinomial.typ"],
   ],
-  ["Цензурированные модели", "bin-tobit.typ"],
+  ["Цензурированные модели", "binary/tobit.typ"],
 ]
 appendix = [
-  ["Математическое ожидание усеченного нормального распределения", "other-trimmed-expectation.typ"],
+  ["Математическое ожидание усеченного нормального распределения", "binary/trimmed-expectation.typ"],
 ]
 
 [Lecture-5]
 name = "Стационарные временные ряды"
 bibliography = "bibliography.bib"
 blocks = [
-  "other-data.typ",
-  "ts-intro.typ",
-  ["Понятие стационаности", "ts-wstat-stationarity.typ"],
-  ["Лаговый оператор", "ts-lag-operator.typ"],
-  ["Стационарность и обратимость MA процессов", "ts-wstat-ma-stationarity.typ"],
-  ["Стационарность и обратимость AR процессов", "ts-wstat-ar-stationarity.typ"],
+  "intro/data.typ",
+  "ts-stationary/intro.typ",
+  ["Понятие стационаности", "ts-stationary/stationarity.typ"],
+  ["Лаговый оператор", "ts-stationary/lag-operator.typ"],
+  ["Стационарность и обратимость MA процессов", "ts-stationary/ma-stationarity.typ"],
+  ["Стационарность и обратимость AR процессов", "ts-stationary/ar-stationarity.typ"],
   [
     "Процедура Бокса-Дженкинса",
-    "ts-bj.typ",
+    "box-jenkins/intro.typ",
     [
       "Первый этап: идентификация",
-      "ts-wstat-acf-pacf.typ",
+      "ts-stationary/acf-pacf.typ",
     ],
-    ["Третий этап: диагностика", "ts-bj-step-3.typ"],
+    ["Третий этап: диагностика", "box-jenkins/step-3.typ"],
     [
       "Четвертый этап: построение прогнозов",
-      "ts-bj-step-4.typ",
-      ["Качество прогнозов", "ts-fcst-metrics.typ"],
+      "box-jenkins/step-4.typ",
+      ["Качество прогнозов", "box-jenkins/fcst-metrics.typ"],
     ],
   ],
 ]
 appendix = [
-  ["Корни характеристического уравнения", "ts-wstat-ar-char-polynome.typ"],
-  ["Стационарность AR(2)", "ts-wstat-ar2-stationarity.typ"],
-  ["Обратимость MA(2)", "ts-wstat-ma2-invertibility.typ"],
-  ["Сравнение прогнозов между собой", "ts-fcst-tests.typ"],
+  ["Корни характеристического уравнения", "ts-stationary/ar-char-polynome.typ"],
+  ["Стационарность AR(2)", "ts-stationary/ar2-stationarity.typ"],
+  ["Обратимость MA(2)", "ts-stationary/ma2-invertibility.typ"],
+  ["Сравнение прогнозов между собой", "box-jenkins/fcst-tests.typ"],
 ]
 
 [Lecture-6]
 name = "Нестационарные временные ряды"
 bibliography = "bibliography.bib"
 blocks = [
-  "ts-nonstat-rw.typ",
+  "ts-nonstationary/rw.typ",
   [
     "Тесты на наличие единичного корня",
-    "ts-nonstat-uroot-base.typ",
+    "ts-nonstationary/uroot-base.typ",
   ],
   [
     "Векторные авторегрессии",
-    "ts-var.typ",
-    "ts-var-irf.typ",
+    "var-coint/var.typ",
+    "var-coint/var-irf.typ",
   ],
   [
     "Коинтеграция",
-    "ts-coint.typ",
-    ["Тестирование коинтеграции", "ts-coint-tests.typ"],
+    "var-coint/coint.typ",
+    ["Тестирование коинтеграции", "var-coint/coint-tests.typ"],
   ],
 ]
 appendix = [
-  ["Обоснование формулы ADF", "ts-nonstat-uroot-adf.typ"],
-  ["Тесты на наличие единичного корня: сдвиги", "ts-nonstat-uroot-breaks.typ"],
-  ["Тесты на наличие единичного корня: сезонность", "ts-nonstat-uroot-season.typ"],
+  ["Обоснование формулы ADF", "ts-nonstationary/uroot-adf.typ"],
+  ["Тесты на наличие единичного корня: сдвиги", "ts-nonstationary/uroot-breaks.typ"],
+  ["Тесты на наличие единичного корня: сезонность", "ts-nonstationary/uroot-season.typ"],
 ]
 
 [Lecture-7]
 name = "Модели панельных данных"
 bibliography = "bibliography.bib"
 blocks = [
-  "other-data.typ",
-  ["Сквозная регрессия", "panel-pool.typ"],
-  ["Регрессия с фиксированными эффектами", "panel-fe.typ"],
-  ["Регрессия со случайными эффектами", "panel-re.typ"],
-  ["Тестирование гипотез", "panel-tests.typ"],
+  "intro/data.typ",
+  ["Сквозная регрессия", "panel/pool.typ"],
+  ["Регрессия с фиксированными эффектами", "panel/fe.typ"],
+  ["Регрессия со случайными эффектами", "panel/re.typ"],
+  ["Тестирование гипотез", "panel/tests.typ"],
 ]
 appendix = [
-  ["Динамические панельные регрессии", "panel-arellano-bond.typ"],
+  ["Динамические панельные регрессии", "panel/arellano-bond.typ"],
 ]

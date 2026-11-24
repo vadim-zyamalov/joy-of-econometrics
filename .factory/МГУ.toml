@@ -2,24 +2,24 @@
 name = "Стационарные временные ряды"
 bibliography = "bibliography.bib"
 blocks = [
-  "ts-intro.typ",
+  "ts-stationary/intro.typ",
   [
     "Стационарность",
-    "ts-wstat-stationarity.typ",
-    "ts-wstat-ma-stationarity.typ",
-    "ts-wstat-ar-stationarity.typ",
+    "ts-stationary/stationarity.typ",
+    "ts-stationary/ma-stationarity.typ",
+    "ts-stationary/ar-stationarity.typ",
   ],
-  ["Процедура Бокса-Дженкинса", "ts-bj.typ"],
+  ["Процедура Бокса-Дженкинса", "box-jenkins/intro.typ"],
   [
     "ACF и PACF",
-    "ts-wstat-acf-pacf.typ",
+    "ts-stationary/acf-pacf.typ",
   ],
-  ["Третий этап процедуры Бокса-Дженкинса", "ts-bj-step-3.typ"],
+  ["Третий этап процедуры Бокса-Дженкинса", "box-jenkins/step-3.typ"],
 ]
 appendix = [
-  ["Синтаксис формул в стиле R", "other-formuli.typ"],
-  ["Стационарность AR(2)", "ts-wstat-ar2-stationarity.typ"],
-  ["Обратимость MA(2)", "ts-wstat-ma2-invertibility.typ"],
+  ["Синтаксис формул в стиле R", "intro/formuli.typ"],
+  ["Стационарность AR(2)", "ts-stationary/ar2-stationarity.typ"],
+  ["Обратимость MA(2)", "ts-stationary/ma2-invertibility.typ"],
 ]
 
 [Lecture-2]
@@ -28,20 +28,20 @@ bibliography = "bibliography.bib"
 blocks = [
   [
     "Нестационарные временные ряды",
-    "ts-nonstat-rw.typ",
-    ["Тесты на наличие единичного корня", "ts-nonstat-uroot-base.typ"],
-    ["Тесты на наличие единичного корня: сдвиги", "ts-nonstat-uroot-breaks.typ"],
-    ["Тесты на наличие единичного корня: сезонность", "ts-nonstat-uroot-season.typ"],
+    "ts-nonstationary/rw.typ",
+    ["Тесты на наличие единичного корня", "ts-nonstationary/uroot-base.typ"],
+    ["Тесты на наличие единичного корня: сдвиги", "ts-nonstationary/uroot-breaks.typ"],
+    ["Тесты на наличие единичного корня: сезонность", "ts-nonstationary/uroot-season.typ"],
   ],
   [
     "Векторные авторегрессии",
-    "ts-var.typ",
-    "ts-var-irf.typ",
+    "var-coint/var.typ",
+    "var-coint/var-irf.typ",
   ],
   [
     "Коинтеграция",
-    "ts-coint.typ",
-    ["Тестирование коинтеграции", "ts-coint-tests.typ"],
+    "var-coint/coint.typ",
+    ["Тестирование коинтеграции", "var-coint/coint-tests.typ"],
   ],
 ]
 
@@ -51,18 +51,18 @@ bibliography = "bibliography.bib"
 blocks = [
   [
     "Метод максимального правдоподобия",
-    "est-MaxLikelihood.typ",
+    "estimation/MaxLikelihood.typ",
     [
       "Примеры",
-      ["Линейная регрессия", "est-MaxLikelihood-linear.typ"],
-      ["AR(p)", "est-MaxLikelihood-ar.typ"],
-      ["MA(1)", "est-MaxLikelihood-ma.typ"],
+      ["Линейная регрессия", "estimation/MaxLikelihood-linear.typ"],
+      ["AR(p)", "estimation/MaxLikelihood-ar.typ"],
+      ["MA(1)", "estimation/MaxLikelihood-ma.typ"],
     ]
   ],
   [
     "Обобщенный метод моментов",
-    "est-GMM.typ",
-    ["Примеры", "est-GMM-examples.typ"],
+    "estimation/GMM.typ",
+    ["Примеры", "estimation/GMM-examples.typ"],
   ]
 ]
 
@@ -72,8 +72,8 @@ bibliography = "bibliography.bib"
 blocks = [
   [
     "Четвертый этап: прогнозирование с применением моделей временных рядов",
-    "ts-bj-step-4.typ",
-    "ts-fcst-metrics.typ",
-    ["Сравнение прогнозов между собой", "ts-fcst-tests.typ"],
+    "box-jenkins/step-4.typ",
+    "box-jenkins/fcst-metrics.typ",
+    ["Сравнение прогнозов между собой", "box-jenkins/fcst-tests.typ"],
   ]
 ]

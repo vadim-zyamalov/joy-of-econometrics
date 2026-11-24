@@ -1,66 +1,66 @@
 [Lecture-1]
 name = "Оценки и гипотезы"
 blocks = [
-  "gp-estimates.typ",
-  ["Тестирование гипотез", "gp-hypotheses.typ"],
-  ["Размер и мощность", "gp-hypotheses-power.typ"],
-  ["Примеры тестов", "gp-hypotheses-example.typ"],
+  "intro/estimates.typ",
+  ["Тестирование гипотез", "intro/hypotheses.typ"],
+  ["Размер и мощность", "intro/hypotheses-power.typ"],
+  ["Примеры тестов", "intro/hypotheses-example.typ"],
 ]
 
 [Lecture-2]
 name = "Парная линейная регрессия"
 blocks = [
-  "other-data.typ",
+  "intro/data.typ",
   [
     "Парная линейная регрессия",
-    "cs-pair.typ",
-    ["Метод наименьших квадратов", "cs-pair-ols.typ"],
-    ["Критерии качества", "cs-pair-metrics.typ"],
-    ["Тестирование гипотез", "cs-pair-hypotheses.typ"],
+    "pair-reg/intro.typ",
+    ["Метод наименьших квадратов", "pair-reg/ols.typ"],
+    ["Критерии качества", "pair-reg/metrics.typ"],
+    ["Тестирование гипотез", "pair-reg/hypotheses.typ"],
   ],
   [
     "Специальные виды регрессий",
-    ["Регрессия без константы", "cs-pair-nocons.typ"],
-    ["Регрессия с фиктивными регрессорами", "cs-other-dummy.typ"],
+    ["Регрессия без константы", "pair-reg/nocons.typ"],
+    ["Регрессия с фиктивными регрессорами", "pair-reg/dummy.typ"],
   ],
 ]
-appendix = [["Графическая инетрпретация", "cs-pair-ols-graph.typ"]]
+appendix = [["Графическая инетрпретация", "pair-reg/ols-graph.typ"]]
 
 [Lecture-3]
 name = "Теорема Гаусса-Маркова"
 bibliography = "bibliography.bib"
 blocks = [
-  ["Теорема Гаусса-Маркова", "cs-pair-gauss-markov.typ"],
-  ["Нарушение 1 условия", "cs-gm-violation-1.typ"],
-  ["Нарушение 2 условия", "cs-gm-violation-2.typ"],
-  ["Нарушение 3 условия", "cs-gm-violation-3.typ"],
+  ["Теорема Гаусса-Маркова", "gauss-markov/proof-pair.typ"],
+  ["Нарушение 1 условия", "gauss-markov/violation-1.typ"],
+  ["Нарушение 2 условия", "gauss-markov/violation-2.typ"],
+  ["Нарушение 3 условия", "gauss-markov/violation-3.typ"],
 ]
-appendix = ["other-cochrane-orcutt.typ"]
+appendix = ["gauss-markov/cochrane-orcutt.typ"]
 
 [Lecture-4]
 name = "Множественная регрессия"
 bibliography = "bibliography.bib"
 blocks = [
-  "cs-multi-ols.typ",
-  ["Теорема Гаусса-Маркова", "cs-multi-gauss-markov.typ"],
-  ["Нарушение 4 условия", "cs-gm-violation-4.typ"],
-  ["Критерии качества", "cs-multi-metrics.typ"],
-  ["Тестирование гипотез", "cs-multi-hypotheses.typ"],
+  "multi-reg/ols.typ",
+  ["Теорема Гаусса-Маркова", "gauss-markov/proof-multi.typ"],
+  ["Нарушение 4 условия", "gauss-markov/violation-4.typ"],
+  ["Критерии качества", "multi-reg/metrics.typ"],
+  ["Тестирование гипотез", "multi-reg/hypotheses.typ"],
 ]
 appendix = [
-  ["Регрессия по частям", "other-partial-regression.typ"],
-  ["Вывод формулы для VIF", "other-vif.typ"],
+  ["Регрессия по частям", "multi-reg/partial-regression.typ"],
+  ["Вывод формулы для VIF", "gauss-markov/vif.typ"],
 ]
 
 [Lecture-5]
 name = "Контрольные и инструментальные переменные"
 bibliography = "bibliography.bib"
 blocks = [
-  ["Контрольные переменные", "cs-multi-controls.typ"],
+  ["Контрольные переменные", "multi-reg/controls.typ"],
   [
     "Инструментальные переменные",
-    "cs-instrumental.typ",
-    ["Тестирование гипотез", "cs-instrumental-tests.typ"],
+    "multi-reg/instrumental.typ",
+    ["Тестирование гипотез", "multi-reg/instrumental-tests.typ"],
   ]
 ]
 
@@ -68,71 +68,71 @@ blocks = [
 name = "Нелинейные модели"
 bibliography = "bibliography.bib"
 blocks = [
-  "cs-nonlinear.typ",
-  ["Полиномиальные модели", "cs-other-polynomial.typ"],
-  ["Логарифмические модели", "cs-other-log.typ"],
-  ["Эффекты взаимодействия", "cs-other-interactions.typ"],
-  ["Выбор спецификации", "cs-nonlinear-select.typ"],
+  "nonlinear/nonlinear.typ",
+  ["Полиномиальные модели", "nonlinear/polynomial.typ"],
+  ["Логарифмические модели", "nonlinear/log.typ"],
+  ["Эффекты взаимодействия", "nonlinear/interactions.typ"],
+  ["Выбор спецификации", "nonlinear/select.typ"],
 ]
 
 [Lecture-7]
 name = "Стационарные временные ряды"
 bibliography = "bibliography.bib"
 blocks = [
-  "other-data.typ",
-  "ts-intro.typ",
-  ["Понятие стационаности", "ts-wstat-stationarity.typ"],
-  ["Лаговый оператор", "ts-lag-operator.typ"],
-  ["Стационарность и обратимость MA процессов", "ts-wstat-ma-stationarity.typ"],
-  ["Стационарность и обратимость AR процессов", "ts-wstat-ar-stationarity.typ"],
+  "intro/data.typ",
+  "ts-stationary/intro.typ",
+  ["Понятие стационаности", "ts-stationary/stationarity.typ"],
+  ["Лаговый оператор", "ts-stationary/lag-operator.typ"],
+  ["Стационарность и обратимость MA процессов", "ts-stationary/ma-stationarity.typ"],
+  ["Стационарность и обратимость AR процессов", "ts-stationary/ar-stationarity.typ"],
 ]
 appendix = [
-  ["Корни характеристического уравнения", "ts-wstat-ar-char-polynome.typ"],
-  ["Стационарность AR(2)", "ts-wstat-ar2-stationarity.typ"],
+  ["Корни характеристического уравнения", "ts-stationary/ar-char-polynome.typ"],
+  ["Стационарность AR(2)", "ts-stationary/ar2-stationarity.typ"],
 ]
 
 [Lecture-8]
 name = "ACF и PACF"
 blocks = [
-  "ts-wstat-acf-pacf.typ",
+  "ts-stationary/acf-pacf.typ",
 ]
 
 [Lecture-9]
 name = "Нестационарные временные ряды"
 bibliography = "bibliography.bib"
 blocks = [
-  "ts-nonstat-rw.typ",
-  "ts-nonstat-uroot-base.typ",
+  "ts-nonstationary/rw.typ",
+  "ts-nonstationary/uroot-base.typ",
 ]
 appendix = [
-  "ts-nonstat-uroot-adf.typ",
+  "ts-nonstationary/uroot-adf.typ",
 ]
 
 [Lecture-10]
 name = "Процедура Бокса-Дженкинса"
 bibliography = "bibliography.bib"
 blocks = [
-  "ts-bj.typ",
-  ["Третий этап: диагностика", "ts-bj-step-3.typ"],
+  "box-jenkins/intro.typ",
+  ["Третий этап: диагностика", "box-jenkins/step-3.typ"],
   [
     "Четвертый этап: прогнозирование с применением моделей временных рядов",
-    "ts-bj-step-4.typ",
-    "ts-fcst-metrics.typ",
+    "box-jenkins/step-4.typ",
+    "box-jenkins/fcst-metrics.typ",
   ],
 ]
 appendix = [
-  ["Сравнение прогнозов между собой", "ts-fcst-tests.typ"],
+  ["Сравнение прогнозов между собой", "box-jenkins/fcst-tests.typ"],
 ]
 
 [Lecture-11]
 name = "Коинтеграция и VAR"
 bibliography = "bibliography.bib"
 blocks = [
-  "ts-coint.typ",
+  "var-coint/coint.typ",
   [
     "Векторные авторегрессии",
-    "ts-var.typ",
-    ["Функция импульсных откликов", "ts-var-irf.typ"],
+    "var-coint/var.typ",
+    ["Функция импульсных откликов", "var-coint/var-irf.typ"],
   ],
 ]
 
@@ -140,28 +140,28 @@ blocks = [
 name = "Тестирование коинтеграции"
 bibliography = "bibliography.bib"
 blocks = [
-  "ts-coint.typ",
-  "ts-coint-tests.typ",
+  "var-coint/coint.typ",
+  "var-coint/coint-tests.typ",
 ]
 
 [Lecture-13]
 name = "Модели дискретного выбора"
 bibliography = "bibliography.bib"
 blocks = [
-  ["Линейная модель вероятности", "bin-linear.typ"],
+  ["Линейная модель вероятности", "binary/linear.typ"],
   [
     "Модели бинарного выбора",
-    "bin-probit.typ",
-    ["Критерии качества", "bin-r2.typ"],
-    ["Порядковая модель", "bin-ordered.typ"],
+    "binary/probit.typ",
+    ["Критерии качества", "binary/r2.typ"],
+    ["Порядковая модель", "binary/ordered.typ"],
   ],
 ]
 appendix = [
-  ["Модели множественного выбора", "bin-multinomial.typ"],
+  ["Модели множественного выбора", "binary/multinomial.typ"],
   [
     "Цензурированные регрессии",
-    "bin-tobit.typ",
-    ["Математическое ожидание усеченного нормального распределения", "other-trimmed-expectation.typ"],
+    "binary/tobit.typ",
+    ["Математическое ожидание усеченного нормального распределения", "binary/trimmed-expectation.typ"],
   ],
 ]
 
@@ -169,12 +169,12 @@ appendix = [
 name = "Модели панельных данных"
 bibliography = "bibliography.bib"
 blocks = [
-  "other-data.typ",
-  ["Сквозная регрессия", "panel-pool.typ"],
-  ["Регрессия с фиксированными эффектами", "panel-fe.typ"],
-  ["Регрессия со случайными эффектами", "panel-re.typ"],
-  ["Тестирование гипотез", "panel-tests.typ"],
+  "intro/data.typ",
+  ["Сквозная регрессия", "panel/pool.typ"],
+  ["Регрессия с фиксированными эффектами", "panel/fe.typ"],
+  ["Регрессия со случайными эффектами", "panel/re.typ"],
+  ["Тестирование гипотез", "panel/tests.typ"],
 ]
 appendix = [
-  ["Динамические панельные регрессии", "panel-arellano-bond.typ"],
+  ["Динамические панельные регрессии", "panel/arellano-bond.typ"],
 ]
