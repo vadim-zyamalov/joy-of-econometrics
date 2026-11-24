@@ -67,9 +67,9 @@ $] <VAR-2>
 + #cite(<sims1990inference>) показали, что даже если VAR не стационарна, то можно оценивать ее *не* в разностях.
 
 Приведенная VAR вида @VAR-2 будет стационарной, если все корни характеристического уравнения
-$ det [ lambda^p I_n - lambda^(p - 1)Phi_1 - lambda^(p - 2)Phi_2 - dots.h.c- Phi_p ] = 0 $
+$ det [ lambda^p I_n - lambda^(p - 1) Phi_1 - lambda^(p - 2) Phi_2 - dots.h.c - Phi_p ] = 0 $
 лежат *внутри* единичного круга, а корни обратного характеристического уравнения
-$ det [ I_n - lambda Phi_1 - lambda^2 Phi_2 - dots.h.c- lambda^p Phi_p ] = 0 $
+$ det [ I_n - lambda Phi_1 - lambda^2 Phi_2 - dots.h.c - lambda^p Phi_p ] = 0 $
 лежат *вне* единичного круга.
 
 Математическое ожидание $y_t$ для стационарной VAR модели имеет вид
