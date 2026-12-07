@@ -9,8 +9,9 @@ import graph;
 import stats;
 
 picture pPool, pFE;
-unitsize(1cm, pic=pPool);
-unitsize(1cm, pic=pFE);
+unitsize(5mm, pic=pPool);
+unitsize(5mm, pic=pFE);
+real scaler = 5;
 
 int nt = 100;
 int n = 4;
@@ -19,7 +20,7 @@ pair[] dxPool = {(0, 0), (1, .33), (2, .66), (3, .99)};
 pair[] dxFE = {(0, 0), (1, 1), (2, 2), (3, 3)};
 pen[] pens = {orange, red, green, blue};
 
-real[][][] gendata(int n, int nt, real sigma = .1) {
+real[][][] gendata(int n, int nt, real sigma = .5) {
 	real[][] x, y, w, z;
 	for (int i : sequence(n)) {
 		x[i] = new real[nt];
@@ -27,12 +28,12 @@ real[][][] gendata(int n, int nt, real sigma = .1) {
 		w[i] = new real[nt];
 		z[i] = new real[nt];
 		for (int t : sequence(nt)) {
-			real xit = unitrand();
+			real xit = unitrand() * scaler;
 			real yit = a1 * xit + Gaussrand() * sigma;
-    		x[i][t] = xit + dxPool[i].x;
-    		y[i][t] = yit + dxPool[i].y;
-    		w[i][t] = xit + dxFE[i].x;
-    		z[i][t] = yit + dxFE[i].y;
+    		x[i][t] = xit + dxPool[i].x * scaler;
+    		y[i][t] = yit + dxPool[i].y * scaler;
+    		w[i][t] = xit + dxFE[i].x * scaler;
+    		z[i][t] = yit + dxFE[i].y * scaler;
     	}
 	}
 	return new real[][][] {x, y, w, z};
@@ -57,12 +58,12 @@ for (int i : sequence(n)) {
 		real minw = min(w[i]) - .1, maxw = max(w[i]) + .1;
 
 		// Pool
-		filldraw(pPool, Circle((x[i][t], y[i][t]), .025), white, pens[i]);
+		filldraw(pPool, Circle((x[i][t], y[i][t]), .1), white, pens[i]);
 		linefit reg = leastsquares(x[i], y[i]);
 		draw(pPool, (minx, reg.fit(minx))--(maxx, reg.fit(maxx)), black+dotted);
 
 		// FE
-		filldraw(pFE, Circle((w[i][t], z[i][t]), .025), white, pens[i]);
+		filldraw(pFE, Circle((w[i][t], z[i][t]), .1), white, pens[i]);
 		linefit reg = leastsquares(w[i], z[i]);
 		draw(pFE, (minw, reg.fit(minw))--(maxw, reg.fit(maxw)), black+dotted);
 	}

@@ -6,6 +6,7 @@ settings.prc = false;
 settings.render = 0;
 
 unitsize(5mm);
+size(0, 5cm);
 
 import graph;
 import stats;

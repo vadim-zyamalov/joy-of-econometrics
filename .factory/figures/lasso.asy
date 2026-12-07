@@ -13,15 +13,17 @@ path_real ell(pair c, real a, real b, real rot) {
 	return new path(real sc) { return ellipse(c, a, b, rot, sc); };
 }
 
+
 picture pLasso, pRidge;
 
 currentpicture=pLasso;
 
-unitsize(1cm);
+unitsize(5mm);
+real scale = 2;
 
-pair bhat=(2, 3);
+pair bhat=(2, 3) * scale;
 real rot=30;
-real a=1, b=.5, t=1.5;
+real a=1 * scale, b=0.5 * scale, t=1.5 * scale;
 
 path sq=(t,0)--(0,t)--(-t,0)--(0,-t)--(cycle);
 filldraw(sq, green+opacity(.5), green*.5);
@@ -47,11 +49,12 @@ shipout("lasso");
 
 currentpicture=pRidge;
 
-unitsize(1cm);
+unitsize(5mm);
+real scale = 2;
 
-pair bhat=(2, 3);
+pair bhat=(2, 3) * scale;
 real rot=30;
-real a=1, b=.5, t=1.5;
+real a=1 * scale, b=0.5 * scale, t=1.5 * scale;
 
 path sq=Circle((0, 0), t);
 filldraw(sq, green+opacity(.5), green*.5);

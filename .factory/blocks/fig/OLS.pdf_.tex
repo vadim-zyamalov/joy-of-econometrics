@@ -1,0 +1,56 @@
+\documentclass[12pt]{article}
+\usepackage{fontspec}\usepackage{unicode-math}\setmainfont{Noto Sans}\setmathfont{Noto Sans Math}
+
+
+\newbox\ASYbox
+\newdimen\ASYdimen
+\def\ASYprefix{..\\blocks\\fig\\}
+\long\def\ASYbase#1#2{\leavevmode\setbox\ASYbox=\hbox{#1}%\ASYdimen=\ht\ASYbox%
+\setbox\ASYbox=\hbox{#2}\lower\ASYdimen\box\ASYbox}
+\pagestyle{empty}
+\textheight=2048pt
+\textwidth=2048pt
+\begin{document}
+\makeatletter%
+\let\ASYencoding\f@encoding%
+\let\ASYfamily\f@family%
+\let\ASYseries\f@series%
+\let\ASYshape\f@shape%
+\makeatother%
+\fontsize{12.000000}{14.400000}\selectfont%
+\usefont{\ASYencoding}{\ASYfamily}{\ASYseries}{\ASYshape}%
+$\bar{\mathbf{y}}=\bar{y}\mathbf{1}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\beta_0\mathbf{1}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\beta_1\mathbf{x}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\hat{\mathbf{u}}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\hat{\mathbf{y}}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\hat{\mathbf{y}}-\bar{\mathbf{y}}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\langle\mathbf{1}, \tilde{\mathbf{u}}\rangle\neq0$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\mathbf{1}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\mathbf{x}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\mathbf{y}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\mathbf{y}-\bar{\mathbf{y}}$\ %
+\fontsize{12.000000}{14.400000}\selectfont%
+\newpage
+$\tilde{\mathbf{u}}$\ %
+\end{document}
