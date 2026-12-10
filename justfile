@@ -3,6 +3,9 @@ default := '/d/Yandex.Disk/03. Преподавание/Эконометрика
 build uni:
 	uv run py .factory/process.py ".factory/{{uni}}.toml" -p .factory/blocks -o "{{uni}}/Лекции"
 
+book uni:
+	uv run py .factory/process.py ".factory/{{uni}}.toml" -b -p .factory/blocks -o "{{uni}}"
+
 sync uni path=default:
 	#!git-bash.exe
 	set -euxo pipefail

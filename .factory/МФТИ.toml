@@ -1,3 +1,7 @@
+name = "Эконометрика МФТИ"
+author = "Зямалов В.Е."
+year = "2026"
+
 [Lecture-1]
 name = "Оценки и гипотезы"
 blocks = [
@@ -24,7 +28,7 @@ blocks = [
     ["Регрессия с фиктивными регрессорами", "pair-reg/dummy.typ"],
   ],
 ]
-appendix = [["Графическая инетрпретация", "pair-reg/ols-graph.typ"]]
+appendix = [["Графическая интерпретация", "pair-reg/ols-graph.typ"]]
 
 [Lecture-3]
 name = "Теорема Гаусса-Маркова"
@@ -50,6 +54,8 @@ blocks = [
 appendix = [
   ["Регрессия по частям", "multi-reg/partial-regression.typ"],
   ["Вывод формулы для VIF", "gauss-markov/vif.typ"],
+  ["Распределение хи-квадрат", "multi-reg/chi2.typ"],
+  ["Модель с 3-мя регрессорами", "multi-reg/ols-3reg.typ"],
 ]
 
 [Lecture-5]

@@ -68,7 +68,7 @@ $
   Corr (omega_i,u_i) & = 0
 $
 
-Во - первых, если $X$ измерена с ошибкой, то в реальности мы оцениваем следующую модель
+Во-первых, если $X$ измерена с ошибкой, то в реальности мы оцениваем следующую модель
 $
   y_i = beta_0 + beta_1 tilde(x)_i + underbrace(beta_i (x_i - tilde(x)_i) + u_i, nu_i = - beta_1 omega_i + u_i)
 $
@@ -78,7 +78,7 @@ $
   hat(beta)_1 = beta_1 + frac(sum^n_(i = 1)(tilde(x)_i - macron(tilde(x))) nu_i, sum^n_(i = 1)(tilde(x)_i - macron(tilde(x)))^2) = beta_1 + frac(1/n sum^n_(i = 1)(tilde(x)_i - macron(tilde(x))) nu_i, 1/n sum^n_(i = 1)(tilde(x)_i - macron(tilde(x)))^2)
 $
 
-Во - вторых, из свойств оценок следует, что
+Во-вторых, из свойств оценок следует, что
 $
   1/n sum^n_(i = 1)(tilde(x)_i - macron(tilde(x))) nu_i & limits(arrow.r.long)^p Cov (nu,tilde(x)) = - beta_1 sigma^2_(omega) \
   1/n sum^n_(i = 1)(tilde(x)_i - macron(tilde(x)))^2 & limits(arrow.r.long)^p sigma^2_(tilde(x)) = sigma^2_x + sigma^2_(omega)

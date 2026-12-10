@@ -118,14 +118,14 @@ $
 
 То есть
 $
-  Ex [ display(frac(hat(Vect(u))_(B)'hat(Vect(u))_B, N - K)) ] & = sigma^2_B = sigma^2_(epsilon) + T sigma^2_(mu) \
-  hat(sigma)^2_B & = display(frac(hat(Vect(u))^(prime)_B hat(Vect(u))_B, N - K))
+  Ex [ display(frac(hat(Vect(u))^prime_B hat(Vect(u))_B, N - K)) ] & = sigma^2_B = sigma^2_(epsilon) + T sigma^2_(mu) \
+  hat(sigma)^2_B & = display(frac(hat(Vect(u))^prime_B hat(Vect(u))_B, N - K))
 $
 
 Данная формула отличается от @eq-ch7-Var.B на множитель $T$, так как она рассчитывалась для вектора $hat(Vect(u))_B$ длиной $N T$, а @eq-ch7-Var.B — для вектора средних длиной $N$.
 
 Аналогично
-$ hat(sigma)^2_W = hat(sigma)^2_(epsilon) = frac(hat(Vect(u))_(W)'hat(Vect(u))_W, N T - N - K) $
+$ hat(sigma)^2_W = hat(sigma)^2_(epsilon) = frac(hat(Vect(u))^prime_W hat(Vect(u))_W, N T - N - K) $
 
 В качестве оценки $theta^2$ можно использовать отношение
 $ hat(theta)^2 = frac(hat(sigma)^2_W, hat(sigma)^2_B), $

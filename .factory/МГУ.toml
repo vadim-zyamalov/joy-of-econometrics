@@ -1,3 +1,7 @@
+name = "Эконометрика МГУ"
+author = "Зямалов В.Е."
+year = "2026"
+
 [Lecture-1]
 name = "Стационарные временные ряды"
 bibliography = "bibliography.bib"

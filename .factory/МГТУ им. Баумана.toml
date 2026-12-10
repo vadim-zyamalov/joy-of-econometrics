@@ -1,3 +1,7 @@
+name = "Эконометрика МГТУ им. Баумана"
+author = "Зямалов В.Е."
+year = "2026"
+
 [Lecture-1]
 name = "Классическая линейная регрессия"
 bibliography = "bibliography.bib"
@@ -25,7 +29,10 @@ blocks = [
     ["Нарушение 4 предпосылки", "gauss-markov/violation-4.typ"],
   ],
 ]
-appendix = [["Распределение хи-квадрат", "multi-reg/chi2.typ"]]
+appendix = [
+  ["Распределение хи-квадрат", "multi-reg/chi2.typ"],
+  ["Модель с 3-мя регрессорами", "multi-reg/ols-3reg.typ"],
+]
 
 [Lecture-2]
 name = "Нарушения предпосылок классической модели"
