@@ -6,7 +6,7 @@
 
 // BEGIN
 
-#align(center)[#image("fig/CoiRW.pdf", width: 95%)]
+#align(center)[#image("/fig/CoiRW.pdf", width: 95%)]
 
 Ряды $y_(1,t),y_(2,t),...,y_(n,t)$ называются коинтегрированными порядка $C I(d,b)$ если:
 + $y_(j,t) tilde.op I (d), forall j$,

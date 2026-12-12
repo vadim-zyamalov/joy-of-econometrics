@@ -19,7 +19,7 @@ $ hat(Vect(y)) = hat(beta)_0 Vect(1) + hat(beta)_1 Vect(x) $
   При этом $hat(Vect(y))$ --- проекция $Vect(y)$, $hat(Vect(u)) = Vect(y) - hat(Vect(y))$.
   Нетрудно показать, что $macron(y)$ является длиной проекции векторов $Vect(y)$ и $hat(Vect(y))$ на $Vect(1)$.
 ][
-  #align(center)[#image("fig/OLS.pdf")]
+  #align(center)[#image("/fig/OLS.pdf")]
 ]
 
 Отобразив все приведенные выше факты на графике, мы получим то, что $italic("TSS") = italic("ESS") + italic("RSS")$ является теоремой Пифагора.

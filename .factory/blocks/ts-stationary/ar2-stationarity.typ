@@ -60,7 +60,7 @@ $ D = a^2_1 + 4 a_2 $
   Значение $v$ зависит от начальных условий и неоднородного члена уравнения.
   Очевидно, что решение стабильно, если $r < 1$.
 
-#align(center)[#image("fig/AR2.sols.pdf")]
+#align(center)[#image("/fig/AR2.sols.pdf")]
 
 = Коэффициенты процесса
 
@@ -86,7 +86,7 @@ $
 откуда следует, что
 $ cases(2 - a_1 > 0, a^2_1 + 4 a_2 < a^2_1 - 4 a_1 + 4) => cases(a_1 < 2, a_2 < - a_1 + 1) $
 
-#align(center)[#image("fig/AR2.sols.g.pdf")]
+#align(center)[#image("/fig/AR2.sols.g.pdf")]
 
 Если $D = 0$, то есть $a_2 = - 1/4 a^2_1$, то
 $
@@ -94,7 +94,7 @@ $
   - 2 < a_1 < 2
 $
 
-#align(center)[#image("fig/AR2.sols.e.pdf")]
+#align(center)[#image("/fig/AR2.sols.e.pdf")]
 
 Если же $D < 0$, то есть $a_2 < -1/4 a^2_1$, то
 $
@@ -105,11 +105,11 @@ $
             -1 & < a_2 < 0
 $
 
-#align(center)[#image("fig/AR2.sols.l.pdf")]
+#align(center)[#image("/fig/AR2.sols.l.pdf")]
 
 
 Все это можно подытожить @fig-p4.6.
 #figure(
-  [#image("fig/AR2.sols.all.pdf", width: 100%)],
+  [#image("/fig/AR2.sols.all.pdf", width: 100%)],
   caption: [Область стационарности процесса AR(2)],
 ) <fig-p4.6>

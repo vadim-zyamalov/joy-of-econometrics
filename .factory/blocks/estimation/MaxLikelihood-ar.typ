@@ -76,4 +76,4 @@ $
 $ hat(sigma)^2 = frac(1, T - p) sum^T_(t = p + 1) e^2_t $
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

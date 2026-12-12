@@ -11,7 +11,7 @@
   который очевидным образом можно переписать в виде
   $ y_t = y_0 + limits(sum)^t_(i = 1) epsilon_i $
 
-  #align(center)[#image("fig/RW.pdf", width: 95%)]
+  #align(center)[#image("/fig/RW.pdf", width: 95%)]
 
   Данный процесс не является слабостационарным:
   + $Ex y_t = Ex (y_0 + limits(sum)^t_(i = 1)epsilon_i) = y_0 + limits(sum)^t_(i = 1)Ex epsilon_i = y_0$,

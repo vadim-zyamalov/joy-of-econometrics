@@ -42,12 +42,12 @@ $ Y_i = hat(beta)_0 + hat(beta)_1 X_i + hat(u)_i $
 0. Мы *действительно* имеем дело с линейной моделью!
 1. $Ex (u_i vert X_i) = 0$.
   Данная предпосылка говорит о том, что наблюдения могут отклоняться от линии регрессии в моменте, но в среднем эти отклонения должны быть нулевыми.
-  #align(center)[#image(height: 15%, "fig/OLS_homo_errors.pdf")]
+  #align(center)[#image(height: 15%, "/fig/OLS_homo_errors.pdf")]
 2. $(Y_i, X_i) tilde.op "iid"$.
   Данная предпосылка означает, что выборка должны быть случайной и независимой.
 3. $Y_i$ и $X_i$ должны иметь конечные четвертые моменты.
   Иначе это формулируется как отсутствие сильных выбросов.
-  #align(center)[#image(height: 25%, "fig/OLS_outliers.pdf")]
+  #align(center)[#image(height: 25%, "/fig/OLS_outliers.pdf")]
 
 При выполнении этих предпосылок,
 + $sqrt(n)(hat(beta)_1 - beta_1) tilde.op_"asy" N(0, sigma_(hat(beta)_1)^2)$ где

@@ -10,7 +10,7 @@
 + $Y$ является нелинейной функцией от $X$.
 + $X$ по-разному влияет на $Y$ в зависимости от третьей переменной $Z$.
 
-#align(center)[#image("fig/nonlinear.pdf")]
+#align(center)[#image("/fig/nonlinear.pdf")]
 
 Предположим, что кривая имеет больший наклон при небольших значениях доходов, и меньший — при более высоких; например, квадратичная зависимость:
 #eqnum[$italic("TestScore")_(i)= beta_(0)+ beta_1 italic("Income")_(i)+ beta_2 italic("Income")^2_(i)+ u_i$] <eq-10.1>
@@ -61,7 +61,7 @@ $ Delta hat(Y) = hat(f) (X_(1)+ Delta X_1,X_2,...,X_k)- hat(f) (X_1,X_2,...,X_k)
     & = 694.04 - 693.62 = 0.42
   $
 
-  #align(center)[#image(width: 60%, "fig/nonlinear_sq.pdf")]
+  #align(center)[#image(width: 60%, "/fig/nonlinear_sq.pdf")]
 ]
 
 == Стандартная ошибка ожидаемого изменения

@@ -6,10 +6,6 @@
 
 // BEGIN
 
-
-
-== MA(1)
-
 Рассмотрим процесс
 $ Y_t = mu + epsilon_t + theta epsilon_(t - 1) $
 где $epsilon sim "WN"(0, sigma^2)$.
@@ -52,7 +48,7 @@ $
 $
 А функция правдоподобия
 $
-  ln L(theta) = - T/2ln (2 pi) - 1/2ln | Vect(Omega) | - 1/2(Vect(y) - Vect(mu))'Vect(Omega)^(- 1) (Vect(y) - Vect(mu))
+  ln L(theta) = - T/2ln (2 pi) - 1/2ln abs(Vect(Omega)) - 1/2(Vect(y) - Vect(mu))'Vect(Omega)^(- 1) (Vect(y) - Vect(mu))
 $ <eq-ma-mle>
 
 = Треугольное разложение
@@ -69,7 +65,7 @@ $ bar(Vect(Omega)) = bar(Vect(A)) times bar(Vect(D)) times bar(Vect(A)') = bar(V
 $ overline(Vect(y)) = Vect(A)^(- 1) (Vect(y) - Vect(mu)) $
 
 С учетом этого @eq-ma-mle примет вид
-$ ln L(theta) = - T/2ln (2 pi) - 1/2ln | Vect(D) | - 1/2overline(Vect(y))' Vect(D)^(- 1) overline(Vect(y)) $
+$ ln L(theta) = - T/2ln (2 pi) - 1/2ln abs(Vect(D)) - 1/2overline(Vect(y))' Vect(D)^(- 1) overline(Vect(y)) $
 
 Если обратить внимание на то, что
 $
@@ -79,7 +75,7 @@ $
 матрица, состоящая из корней элементов матрицы $Vect(D)$, и ввести переменную
 $ tilde(Vect(y)) = Vect(L)^(- 1) (Vect(y) - Vect(mu)) $
 то @eq-ma-mle примет вид
-$ ln L(theta) = - T/2ln (2 pi) - ln | Vect(L) | - 1/2tilde(Vect(y))' tilde(Vect(y)) $
+$ ln L(theta) = - T/2ln (2 pi) - ln abs(Vect(L)) - 1/2 tilde(Vect(y))' tilde(Vect(y)) $
 
 = ARMA(p, q)
 
@@ -106,4 +102,4 @@ $
   $
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

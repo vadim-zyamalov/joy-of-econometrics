@@ -111,12 +111,12 @@ LECTURE_HEADER = """
 
 BOOK_HEADER = """
 #import "@local/beautitled:0.5.0": *
-#import "@local/trinkets:0.1.0": *
 #import "@preview/theorion:0.6.0": *
 #import "@preview/parize:0.2.1": par-indent
 #import "@preview/breather:0.1.0": breathe
 #import "@preview/equate:0.3.3": equate
 #import "@preview/tschich:0.2.0": *
+#import "@local/trinkets:0.1.0": *
 #set document(
   title: "{}",
   author: "{}",
@@ -152,6 +152,7 @@ BOOK_HEADER = """
   appendix-prefix: "Приложение",
   appendix-numbering: asbuk.with(lower: false),
   chapter-pagebreak: true,
+  sticky-headings: true,
 )
 #show: par-indent
 #show: equate.with(breakable: true, number-mode: "label")

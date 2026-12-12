@@ -34,23 +34,23 @@ $
 или
 $
   & ln L(beta_0, beta_1, sigma^2 vert y_1, ..., y_T) = \
-  & = - T/2ln (2 pi) - T/2ln (sigma^2) - frac(1, 2 sigma^2) sum^T_(t = 1) (y_t - beta_0 - beta_1 x_t)^2
+  & = - T/2 ln (2 pi) - T/2 ln (sigma^2) - frac(1, 2 sigma^2) sum^T_(t = 1) (y_t - beta_0 - beta_1 x_t)^2
 $
 
 Найдем необходимые условия первого порядка максимизации функции
 $
-  frac(partial ln L, partial beta_0) & = frac(1, sigma^2) sum^T_(t = 1) (y_t - beta_0 - beta_1 x_t) = 0 \
-  frac(partial ln L, partial beta_1) & = frac(1, sigma^2) sum^T_(t = 1) x_t (y_t - beta_0 - beta_1 x_t) = 0 \
-  frac(partial ln L, partial sigma^2) & = - n/2frac(1, sigma^2) + frac(1, 2 sigma^4) sum^T_(t = 1) (y_t - beta_0 - beta_1 x_t)^2 = 0
+  lr(frac(partial ln L, partial beta_0)|)_(theta = hat(theta)) & = frac(1, hat(sigma)^2) sum^T_(t = 1) (y_t - hat(beta)_0 - hat(beta)_1 x_t) = 0 \
+  lr(frac(partial ln L, partial beta_1)|)_(theta = hat(theta)) & = frac(1, hat(sigma)^2) sum^T_(t = 1) x_t (y_t - hat(beta)_0 - hat(beta)_1 x_t) = 0 \
+  lr(frac(partial ln L, partial sigma^2)|)_(theta = hat(theta)) & = - T/2 frac(1, hat(sigma)^2) + frac(1, 2 hat(sigma)^4) sum^T_(t = 1) (y_t - hat(beta)_0 - hat(beta)_1 x_t)^2 = 0
 $
 Нетрудно заметить, что данные уравнения дают нам оценки
 $
    hat(beta)_0 & = overline(y) - hat(beta)_1 overline(x) \
    hat(beta)_1 & = frac(sum (x_t - overline(x)) (y_t - overline(y)), sum (x_t - overline(x))^2) \
-  hat(sigma)^2 & = 1/n sum e^2_t
+  hat(sigma)^2 & = 1/T sum e^2_t
 $
 То есть полученные оценки коэффициентов совпадают с МНК оценками.
 При этом оценка $sigma^2$ оказывается состоятельной, но смещенной.
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

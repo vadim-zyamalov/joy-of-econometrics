@@ -15,7 +15,7 @@ $ Y_i = beta_1 X_i + u_i $ то:
   - $italic("TSS") eq.not italic("ESS") + italic("RSS")$, то есть $R^2$ не работает!
     В этом случае используем нецентрированный $R^2$ $ R_u^2 = 1 - frac(italic("RSS"), sum_(i = 1)^n Y_i^2) $
 ][
-  #align(center)[#image(height: 30%, "fig/OLS_nocons.pdf")]
+  #align(center)[#image(height: 30%, "/fig/OLS_nocons.pdf")]
 ]
 
 // END

@@ -102,4 +102,4 @@ $ J= T R^2 tilde chi^2 (m_(z)- m_x) $
 Очевидно, что тест можно провести только в случае _переопределенной_ модели.
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

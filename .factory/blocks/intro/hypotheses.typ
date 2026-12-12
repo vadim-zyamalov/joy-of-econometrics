@@ -67,7 +67,7 @@
     Однако, в общем случае это не так: распределение $chi^2$, часто используемое на практике, несимметрично!
 
     #figure(
-      image("fig/fig_chi.png"),
+      image("/fig/fig_chi.png"),
       caption: [Распределение $chi^2$],
     )
 
@@ -79,9 +79,9 @@
         table.hline(),
         table.header[$H_0: mu = mu_0$][отвергается, если][],
         table.hline(),
-        [$H_a: mu eq.not mu_0$], [$bar(t) > t_(1 - alpha / 2)^"crit"$], [#image("fig/fig_twoside.png")],
-        [$H_a: mu < mu_0$], [$t < t_alpha^"crit"$], [#image("fig/fig_left.png")],
-        [$H_a: mu > mu_0$], [$t > t_(1 - alpha)^"crit"$], [#image("fig/fig_right.png")],
+        [$H_a: mu eq.not mu_0$], [$bar(t) > t_(1 - alpha / 2)^"crit"$], [#image("/fig/fig_twoside.png")],
+        [$H_a: mu < mu_0$], [$t < t_alpha^"crit"$], [#image("/fig/fig_left.png")],
+        [$H_a: mu > mu_0$], [$t > t_(1 - alpha)^"crit"$], [#image("/fig/fig_right.png")],
         table.hline(),
       )
     ]
@@ -102,9 +102,9 @@
         table.hline(),
         table.header[$H_0: mu = mu_0$][p-значения],
         table.hline(),
-        [$H_a: mu eq.not mu_0$], [#image("fig/fig_p_twoside.png")],
-        [$H_a: mu < mu_0$], [#image("fig/fig_p_left.png")],
-        [$H_a: mu > mu_0$], [#image("fig/fig_p_right.png")],
+        [$H_a: mu eq.not mu_0$], [#image("/fig/fig_p_twoside.png")],
+        [$H_a: mu < mu_0$], [#image("/fig/fig_p_left.png")],
+        [$H_a: mu > mu_0$], [#image("/fig/fig_p_right.png")],
         table.hline(),
       )
     ]

@@ -1,7 +1,8 @@
 default := '/d/Yandex.Disk/03. Преподавание/Эконометрика'
 
-build uni:
-	uv run py .factory/process.py ".factory/{{uni}}.toml" -p .factory/blocks -o "{{uni}}/Лекции"
+
+build uni lect='none':
+	uv run py .factory/process.py ".factory/{{uni}}.toml" {{ if lect != 'none' { '-l ' + lect } else {''} }} -p .factory/blocks -o "{{uni}}/Лекции"
 
 book uni:
 	uv run py .factory/process.py ".factory/{{uni}}.toml" -b -p .factory/blocks -o "{{uni}}"

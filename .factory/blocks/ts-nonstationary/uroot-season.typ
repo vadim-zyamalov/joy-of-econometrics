@@ -82,4 +82,4 @@ $
     Однако данный подход имеет более низкую мощность.].
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

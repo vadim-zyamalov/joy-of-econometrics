@@ -142,4 +142,4 @@ $
 Главная проблема — требование симметричности распределения $d_(i)$.
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

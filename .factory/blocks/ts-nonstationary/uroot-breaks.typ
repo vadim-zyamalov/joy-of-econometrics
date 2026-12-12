@@ -87,4 +87,4 @@ $
 $ t_(alpha)(lambda_(i n f)) = inf_(lambda in Lambda)t_(alpha)(lambda) $
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

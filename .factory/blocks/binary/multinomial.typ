@@ -25,4 +25,4 @@ $ Pr (y_i = j) = frac(exp { vv(x)^prime_(i j)vv(beta) }, sum_j exp { vv(x)^prime
 Если $K = 2$, то модель превращается в логит модель.
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

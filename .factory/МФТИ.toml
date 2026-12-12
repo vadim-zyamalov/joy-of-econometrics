@@ -185,3 +185,24 @@ blocks = [
 appendix = [
   ["Динамические панельные регрессии", "panel/arellano-bond.typ"],
 ]
+
+[Lecture-15]
+name = "Методы оценивания"
+bibliography = "bibliography.bib"
+blocks = [
+  [
+    "Метод максимального правдоподобия",
+    "estimation/MaxLikelihood.typ",
+    [
+      "Примеры",
+      ["Линейная регрессия", "estimation/MaxLikelihood-linear.typ"],
+      ["AR(p)", "estimation/MaxLikelihood-ar.typ"],
+      ["MA(1)", "estimation/MaxLikelihood-ma.typ"],
+    ]
+  ],
+  [
+    "Обобщенный метод моментов",
+    "estimation/GMM.typ",
+    ["Примеры", "estimation/GMM-examples.typ"],
+  ]
+]

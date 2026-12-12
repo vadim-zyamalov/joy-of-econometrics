@@ -126,4 +126,4 @@ $ Ex (Vect(x)_(i,t - j)Delta epsilon_(i t)) = 0, j in { 1,...,t - 1 } $
 корректировки матриц $Vect(Z)_i$.
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

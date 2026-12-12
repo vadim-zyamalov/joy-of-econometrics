@@ -45,4 +45,4 @@ $
 - стационарный процесс ${y_t}$ эргодичен.
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

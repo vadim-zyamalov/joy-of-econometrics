@@ -72,4 +72,4 @@
 Также можно воспользоваться критическими значениями, рассчитанными в статье #cite(<mackinnon1999numerical>).
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

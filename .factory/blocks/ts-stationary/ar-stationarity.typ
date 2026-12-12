@@ -136,4 +136,4 @@ $ y_t = a_0 + a_1 y_(t - 1) + a_2 y_(t - 2) + dots.h.c + a_p y_(t - p) + epsilon
 
 // END
 
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

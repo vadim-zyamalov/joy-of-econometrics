@@ -76,4 +76,4 @@ $ det [ I_n - lambda Phi_1 - lambda^2 Phi_2 - dots.h.c - lambda^p Phi_p ] = 0 $
 $ Ex Vect(y)_t = Vect(mu)_(n times 1) = (I_n - Phi_1 - dots.h.c- Phi_p)^(-1) Phi_0 $
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

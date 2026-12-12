@@ -108,10 +108,10 @@ $ hat(Vect(Pi)) = (Vect(Z)^(*prime)Vect(Z)^(*))^(-1)Vect(Z)^(*prime)Vect(X)^(*) 
   Это может помочь вам "выстрелить себе в ногу", будьте внимательны!]:
 
 #box(width: 100%, stroke: (left: 2pt + black), inset: 0.5em)[
-  #raw(read("fig/IV.py"), block: true, lang: "python")
+  #raw(read("/fig/IV.py"), block: true, lang: "python")
 ]
 
-#raw(read("fig/IV.txt"), block: true)
+#raw(read("/fig/IV.txt"), block: true)
 
 Обратите внимание на оцененные коэффициенты, близкие к заданным нами, в первом столбце и нули с единицами во втором и третьем столбцах.
 
@@ -168,4 +168,4 @@ $
 При выполнении этих предположений IV-оценки коэффициентов состоятельны и нормально распределены в больших выборках.
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")

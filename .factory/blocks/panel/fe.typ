@@ -67,4 +67,4 @@ $ Vect(W) Vect(B) = Vect(B) Vect(W) = Vect(0), $
 а также $Vect(W) + Vect(B) = Vect(I)_(N T)$.
 
 // END
-#bibliography("bibliography.bib")
+#bibliography("/bibliography.bib")
