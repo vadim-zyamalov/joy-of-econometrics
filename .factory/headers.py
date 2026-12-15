@@ -44,6 +44,7 @@ BOOKLY_HEADER = """
 #show: bookly-fan
 #show: show-theorion
 #show: equate.with(breakable: true, sub-numbering: false, number-mode: "label")
+#set cite(style: "chicago-author-date")
 #show: front-matter
 #tableofcontents
 #show: main-matter

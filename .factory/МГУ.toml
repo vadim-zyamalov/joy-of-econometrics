@@ -82,3 +82,60 @@ blocks = [
     ["Сравнение прогнозов между собой", "box-jenkins/fcst-tests.typ"],
   ]
 ]
+
+[Lecture-5]
+name = "Модели условной гетероскедастичности"
+bibliography = "bibliography.bib"
+blocks = [
+  [
+    "ARCH",
+    "arch/arch.typ",
+    ["GARCH", "arch/garch.typ"],
+    ["Тестирование", "arch/arch-tests.typ"],
+    ["Качество подгонки", "arch/metrics.typ"],
+    ["Прогнозирование", "arch/forecasting.typ"],
+  ],
+  ["Другие ARCH модели", "arch/arch-other.typ"],
+  ["Асимметричные ARCH модели", "arch/arch-asymmetric.typ"],
+  ["Многомерные ARCH модели", "arch/arch-multi.typ"],
+]
+appendix = [
+  ["Вывод формулы долгосрочной дисперсии GARCH процесса", "arch/garch-lrvar.typ"],
+]
+
+[Lecture-6]
+name = "Многорежимные модели"
+bibliography = "bibliography.bib"
+blocks = [
+  [
+    "Нелинейные модели",
+    "multiregime/nlar.typ",
+    ["Тестирование", "multiregime/nlar-testing.typ"],
+  ],
+  ["Проблема Дэвиса", "multiregime/davies.typ"],
+  [
+    "Пороговые модели",
+    "multiregime/tar.typ",
+    ["Тестирование", "multiregime/tar-tests.typ"],
+  ],
+  [
+    "Модели с плавной сменой режимов",
+    "multiregime/star.typ",
+    ["Тестирование", "multiregime/star-testing.typ"],
+    ["Оценивание", "multiregime/star-estimating.typ"],
+  ],
+  [
+    "Векторные STAR модели",
+    "multiregime/vstar.typ",
+    ["Оценивание", "multiregime/vstar-estimating.typ"],
+    ["Тестирование", "multiregime/vstar-testing.typ"],
+    ["Импульсные отклики", "multiregime/vstar-irf.typ"],
+  ]
+]
+appendix = [
+  [
+    "Вывод формул МНК для VSTAR",
+    ["FOC", "multiregime/vstar-estimating-deriv0.typ"],
+    ["МНК", "multiregime/vstar-estimating-deriv1.typ"],
+  ],
+]
