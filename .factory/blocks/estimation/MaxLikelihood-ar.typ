@@ -8,14 +8,16 @@
 
 Рассмотрим функцию правдоподобия для процесса AR($p$)
 $ Y_t = c + alpha_1 Y_(t - 1) + ...+ alpha_p Y_(t - p) + epsilon_t $
-где $epsilon sim "WN"(0, sigma^2)$.
+где $epsilon sim WN(0, sigma^2)$.
 Оцениваемый вектор параметров
 $theta = (c,alpha_1,...,alpha_p,sigma^2)$.
 
 Очевидно, что с описанием данного процесса есть сложность, связанная с первыми $p$ наблюдениями.
-Гамильтон #cite(<hamilton1994time>) использует способ разделения функции на две части.
+Гамильтон #cite(<hamilton1994time>) использует способ разделения функции на две части при помощи условного ММП.
 Первая часть определяет первые $p$ наблюдений как реализацию $p$-мерной Гауссовой случайной величины с математическим ожиданием
 $ mu = frac(c, 1 - sum^p_(i = 1) alpha_i) $
+Очевидно, что для нормальной работы такого подхода требуется слабая стационарность процесса.
+
 Ковариационная матрица $(y_1,...,y_p)$ равна
 $
   sigma^2 Vect(V)_p & = mat(
@@ -34,8 +36,8 @@ $
 Отсюда совместная плотность первых $p$ наблюдений равна
 $
   & f_(Y_p,Y_(p - 1),...,Y_1) (y_p,...,y_(1);theta) = \
-  & wide = (2 pi)^(- p slash 2) | sigma^(- 2) Vect(V)^(- 1)_(p) |^(1 slash 2) exp [ - frac(1, 2 sigma^2) (Vect(y)_p - Vect(mu)_p)'Vect(V)^(- 1)_p (Vect(y)_p - Vect(mu)_p) ] = \
-  & wide = (2 pi)^(- p slash 2) (sigma^(- 2))^(p slash 2) | Vect(V)^(- 1)_(p) |^(1 slash 2) exp [ - frac(1, 2 sigma^2) (Vect(y)_p - Vect(mu)_p)'Vect(V)^(- 1)_p (Vect(y)_p - Vect(mu)_p) ]
+  & wide = (2 pi)^(- p slash 2) abs(sigma^(-2) Vect(V)^(- 1)_(p))^(1 slash 2) exp [ - frac(1, 2 sigma^2) (Vect(y)_p - Vect(mu)_p)'Vect(V)^(- 1)_p (Vect(y)_p - Vect(mu)_p) ] = \
+  & wide = (2 pi sigma^2)^(-p slash 2) abs(Vect(V)^(- 1)_(p))^(1 slash 2) exp [ - frac(1, 2 sigma^2) (Vect(y)_p - Vect(mu)_p)'Vect(V)^(- 1)_p (Vect(y)_p - Vect(mu)_p) ]
 $
 #cite(<galbraith1974inverses>) показали, что элемент $i j$ матрицы $Vect(V)^(- 1)_p$ равен
 $
@@ -61,18 +63,20 @@ $
 $
 А функция правдоподобия
 $
-  ln L(theta vert Vect(y)) & = - T/2ln (2 pi) - T/2ln (sigma^2) + 1/2ln | Vect(V)^(- 1)_(p) | - \
-  & wide - frac(1, 2 sigma^2) (Vect(y)_p - Vect(mu)_p)'Vect(V)^(- 1)_p (Vect(y)_p - Vect(mu)_p) - \
-  & wide - sum^T_(t = p + 1) frac((y_t - alpha_0 - sum^p_(i = 1) alpha_i y_(t - i))^2, 2 sigma^2)
+  cal(L)(Vect(theta)) & = - T/2 ln (2 pi) - T/2 ln (sigma^2) + 1/2 ln abs(Vect(V)^(- 1)_(p)) - \
+                      & wide - frac(1, 2 sigma^2) (Vect(y)_p - Vect(mu)_p)'Vect(V)^(- 1)_p (Vect(y)_p - Vect(mu)_p) - \
+                      & wide - sum^T_(t = p + 1) frac((y_t - alpha_0 - sum^p_(i = 1) alpha_i y_(t - i))^2, 2 sigma^2)
 $
-Если проигнорировать первые $p$ наблюдений, что допускается на больших выборках, то функция правдоподобия примет вид
+
+Если проигнорировать первые $p$ наблюдений, то есть применить метод максимального правдоподобия, условный на первые $p$ наблюдений, что допускается на больших выборках, то функция правдоподобия примет вид
 $
-  & ln L(theta vert y_T, ..., y_(p + 1)) = \
-  & wide = - frac(T - p, 2) ln (2 pi) - frac(T - p, 2) ln (sigma^2) - sum^T_(t = p + 1) frac((y_t - alpha_0 - sum^p_(i = 1) alpha_i y_(t - i))^2, 2 sigma^2)
+  cal(L)(Vect(theta)) = - frac(T - p, 2) ln (2 pi) - frac(T - p, 2) ln (sigma^2) - sum^T_(t = p + 1) frac((y_t - alpha_0 - sum^p_(i = 1) alpha_i y_(t - i))^2, 2 sigma^2)
 $
 Эта функция дает нам в итоге МНК-оценки коэффициентов.
-Оценка $sigma^2$
-равна
+Более того, на больших выборках эти оценки имеют те же асимптотические свойства, что и безусловный ММП.
+Однако последний, как уже было сказано, плохо работает в случае нестационарных процессов, тогда как условные оценки от этого не зависят.
+
+Оценка $sigma^2$ равна
 $ hat(sigma)^2 = frac(1, T - p) sum^T_(t = p + 1) e^2_t $
 
 // END
