@@ -8,6 +8,7 @@ from datetime import datetime
 from typing import Any
 
 import tomlkit
+from headers import DOCUMENT, HEADERS
 
 parser = argparse.ArgumentParser(
     description="TOML to Typst to PDF converter",
@@ -27,14 +28,25 @@ parser.add_argument(
     Если указать эту опцию несколько раз, то будут обработаны все указанные лекции.
     """,
 )
-parser.add_argument(
-    "-b",
-    "--book",
+
+group = parser.add_mutually_exclusive_group(required=False)
+group.add_argument(
+    "-bl",
+    "--bookly",
     action="store_true",
     help="""
-    Создание единой книги с лекциями.
+    Создание единой книги с лекциями при помощи Bookly.
     """,
 )
+group.add_argument(
+    "-bt",
+    "--beautitled",
+    action="store_true",
+    help="""
+    Создание единой книги с лекциями при помощи Beautitled.
+    """,
+)
+
 parser.add_argument(
     "-p",
     "--path",
@@ -61,116 +73,6 @@ parser.add_argument(
     action="store_true",
     help="Пропускать отсутствующие файлы",
 )
-
-DOCUMENT = "#set document(title: [{}])"
-
-LECTURE_HEADER = """
-#import "@local/neat-document:0.1.0": *
-#import "@preview/theorion:0.6.0": *
-#import "@preview/tschich:0.2.0": *
-#show: neat-document.with(margin: tschich-var(210mm, 297mm, 1 / 10), leading: 1em, size: 12pt)
-#show: show-theorion
-"""
-
-# BOOK_HEADER = """
-# #import "@local/bookly:5.3.2": *
-# #import "@local/trinkets:0.1.0": *
-# #import "@preview/theorion:0.6.0": *
-# #set document(
-#   title: "{}",
-#   author: "{}",
-# )
-# #show: bookly.with(
-#   title: "{}",
-#   author: "{}",
-#   theme: fancy,
-#   lang: "ru",
-#   fonts: (
-#     size: 12pt,
-#     body: "Noto Serif",
-#     math: "Noto Sans Math",
-#   ),
-#   title-page: book-title-page(
-#     series: none,
-#     institution: none,
-#     edition: none,
-#     subtitle: none,
-#     year: {},
-#     version-usage: "",
-#   ),
-#   config-options: (
-#     open-right: true,
-#     alt-margins: false,
-#   ),
-# )
-# #show: show-theorion
-# #show: front-matter
-# #tableofcontents
-# #show: main-matter
-# """
-
-BOOK_HEADER = """
-#import "@local/beautitled:0.5.0": *
-#import "@preview/theorion:0.6.0": *
-#import "@preview/parize:0.2.1": par-indent
-#import "@preview/breather:0.1.0": breathe
-#import "@preview/equate:0.3.3": equate
-#import "@preview/tschich:0.2.0": *
-#import "@local/trinkets:0.1.0": *
-#set document(
-  title: "{}",
-  author: "{}",
-)
-#set page(
-  margin: tschich-var(210mm, 297mm, 1 / 10),
-  footer: context align(center)[#counter(page).display("1", both: false)],
-)
-#set par(justify: true)
-#set text(lang: "ru", size: 12pt, font: "Noto Serif", hyphenate: true)
-#show heading: set par(justify: false)
-#show heading: set text(hyphenate: false)
-#show heading: set align(left)
-#show math.equation: set text(font: "Noto Sans Math")
-#set math.equation(supplement: none, numbering: (..nums) => numbering("(1)", ..nums))
-#set cite(style: "chicago-author-date")
-#beautitled-setup(
-  style: "anchor",
-  heading-font: "Noto Sans",
-  primary-color: rgb("#A00F33"),
-  secondary-color: rgb("#C81240"),
-  accent-color: rgb("#002b5b"),
-  part-size: 1.6em,
-  chapter-size: 1.4em,
-  section-size: 1.2em,
-  subsection-size: 1em,
-  subsubsection-size: 1em,
-  part-prefix: "Часть",
-  chapter-prefix: "Глава",
-  section-prefix: "Раздел",
-  subsection-prefix: "Подраздел",
-  subsubsection-prefix: sym.section,
-  appendix-prefix: "Приложение",
-  appendix-numbering: asbuk.with(lower: false),
-  chapter-pagebreak: true,
-  sticky-headings: true,
-)
-#show: par-indent
-#show: equate.with(breakable: true, number-mode: "label")
-#show: breathe
-#show: show-theorion
-#show: beautitled-init
-#beautitled-toc(title: "Содержание", depth: 2)
-#pagebreak(weak: true, to: "odd")
-"""
-
-BOOK_BIBLIO = """
-#chapter(numbered: false)[Список литературы]
-#bibliography("{}", title: none)
-"""
-
-BOOK_APPENDIX = """
-#beautitled-appendix()
-"""
 
 
 def get_toml_content(fname: str) -> dict[str, Any]:
@@ -248,11 +150,12 @@ def lecture_final_typ_file(
     args: argparse.Namespace,
 ) -> list[str]:
     newfile = []
+    heads = HEADERS.get("lecture", {})
 
     if "name" in spec:
         newfile.append(DOCUMENT.format(spec["name"]))
 
-    newfile += LECTURE_HEADER.split("\n")
+    newfile += heads.get("init", "").split("\n")
 
     newfile += get_blocks_recursive(spec.get("blocks", []), args=args)
 
@@ -274,19 +177,28 @@ def book_final_typ_file(
     newfile = []
     appendix = []
 
-    title = specs.get("name", "???")
+    heads = HEADERS.get("bookly" if args.bookly else "beautitled", {})
+
+    title = specs.get("title", "???")
+    subtitle = specs.get("subtitle", "")
     author = specs.get("author", "???")
     year = specs.get("year", datetime.now().year)
     bibliography = []
 
-    newfile += BOOK_HEADER.format(title, author, title, author, year).split("\n")
+    newfile += (
+        heads.get("init", "")
+        .format(title, author, title, author, subtitle, year)
+        .split("\n")
+    )
 
     for lecture in lectures:
         key = f"Lecture-{lecture}"
         spec = specs.get(key, {})
 
         if ("bibliography" in spec) and (bibliography == []):
-            bibliography = BOOK_BIBLIO.format(spec["bibliography"]).split("\n")
+            bibliography = (
+                heads.get("biblio", "").format(spec["bibliography"]).split("\n")
+            )
 
         newfile.append(f"= {spec.get('name', key)}")
         newfile += get_blocks_recursive(spec.get("blocks", []), args=args, shift=1)
@@ -296,7 +208,7 @@ def book_final_typ_file(
     return (
         newfile
         + bibliography
-        + (BOOK_APPENDIX.split("\n") if appendix != [] else [])
+        + (heads.get("appendix", "").split("\n") if appendix != [] else [])
         + appendix
     )
 
@@ -306,7 +218,9 @@ def process_book(
     lectures: list[str],
     args: argparse.Namespace,
 ):
-    newname = specs.get("name", "total_book")
+    title = specs.get("title", "total_book")
+    subtitle = specs.get("subtitle", "")
+    newname = f"{title} ({subtitle})" if subtitle != "" else title
     newfile = book_final_typ_file(specs, lectures, args)
 
     with tempfile.NamedTemporaryFile(
@@ -354,7 +268,7 @@ def process_lecture(
     args: argparse.Namespace,
 ):
     print(f" => {newname}: ", end="")
-    newfile = lecture_final_typ_file(specs.get(key, {}), args)
+    newfile = lecture_final_typ_file(spec, args)
 
     with tempfile.NamedTemporaryFile(
         mode="w",
@@ -409,7 +323,7 @@ if __name__ == "__main__":
         else [k.replace("Lecture-", "") for k in specs if k.startswith("Lecture")]
     )
 
-    if not args.book:
+    if not (args.bookly or args.beautitled):
         for lecture in lectures:
             key, newname = lecture_file_name(lecture, specs, args)
             if key not in specs:

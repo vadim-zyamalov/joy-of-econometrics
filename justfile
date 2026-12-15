@@ -4,8 +4,11 @@ default := '/d/Yandex.Disk/03. Преподавание/Эконометрика
 build uni lect='none':
 	uv run py .factory/process.py ".factory/{{uni}}.toml" {{ if lect != 'none' { '-l ' + lect } else {''} }} -p .factory/blocks -o "{{uni}}/Лекции"
 
+bookly uni:
+	uv run py .factory/process.py ".factory/{{uni}}.toml" -bl -p .factory/blocks -o "{{uni}}"
+
 book uni:
-	uv run py .factory/process.py ".factory/{{uni}}.toml" -b -p .factory/blocks -o "{{uni}}"
+	uv run py .factory/process.py ".factory/{{uni}}.toml" -bt -p .factory/blocks -o "{{uni}}"
 
 sync uni path=default:
 	#!git-bash.exe
