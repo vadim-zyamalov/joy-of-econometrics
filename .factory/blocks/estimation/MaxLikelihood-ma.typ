@@ -48,8 +48,8 @@ $
 $
 А функция правдоподобия
 $
-  ln L(theta) = - T/2ln (2 pi) - 1/2ln abs(Vect(Omega)) - 1/2(Vect(y) - Vect(mu))'Vect(Omega)^(- 1) (Vect(y) - Vect(mu))
-$ <eq-ma-mle>
+  ln L(theta) = - T/2ln (2 pi) - 1/2ln abs(Vect(Omega)) - 1/2(Vect(y) - Vect(mu))'Vect(Omega)^(- 1) (Vect(y) - Vect(mu)) #<eq-ma-mle>
+$
 
 = Треугольное разложение
 

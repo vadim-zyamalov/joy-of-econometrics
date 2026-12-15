@@ -62,7 +62,7 @@ $ y^(*)_t = Vect(X)^(*)Vect(beta) + Vect(epsilon) $
 в первый момент времени, включая константу, на $sqrt(1 - rho^2)$.
 На самом деле эта поправка возникает естественным образом при рассмотрении
 ковариационной матрицы ошибок #cite(<kadiyala1968transformation>)
-#eqnum[$
+$
   Vect(Sigma)_(Vect(u)) = Ex [Vect(u) Vect(u)^(prime)] = underbrace(frac(sigma^2_(epsilon), 1 - rho^2), sigma^2_u) mat(
     delim: "(", 1, rho, rho^2, dots.h.c, rho^(T - 1);
     rho, 1, rho, dots.h.c, rho^(T - 2);
@@ -77,21 +77,21 @@ $ y^(*)_t = Vect(X)^(*)Vect(beta) + Vect(epsilon) $
     dots.v, dots.v, dots.v, dots.down, dots.v, dots.v;
     0, 0, 0, dots.h.c, 1 + rho^2, - rho;
     0, 0, 0, dots.h.c, - rho, 1
-  )
-$] <eq-ch3-R.inv>
+  ) #<eq-ch3-R.inv>
+$
 
 Матрица $Vect(R)^(- 1)$ может быть единственным образом разложена следующим образом
 $ Vect(R)^(-1) = Vect(L)^(prime)Vect(L) $
 где $Vect(L)$ — нижнетреугольная матрица вида
-#eqnum[$
+$
   Vect(L) = frac(1, sqrt(1 - rho^2))mat(
     delim: "(", sqrt(1 - rho^2), 0, 0, dots.h.c, 0, 0 ;
     - rho, 1, 0, dots.h.c, 0, 0 ;
     0, - rho, 1, dots.h.c, 0, 0 ;
     dots.v, dots.v, dots.v, dots.down, dots.v, dots.v;
     0, 0, 0, dots.h.c, - rho, 1
-  )
-$] <eq-ch3-L>
+  ) #<eq-ch3-L>
+$
 Домножив все члены модели слева на эту матрицу, получим
 $ Vect(L) Vect(y) = Vect(L) Vect(X) Vect(beta) + Vect(L) Vect(u) $
 

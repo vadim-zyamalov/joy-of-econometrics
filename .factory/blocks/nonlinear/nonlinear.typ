@@ -13,7 +13,7 @@
 #align(center)[#image("/fig/nonlinear.pdf")]
 
 Предположим, что кривая имеет больший наклон при небольших значениях доходов, и меньший — при более высоких; например, квадратичная зависимость:
-#eqnum[$italic("TestScore")_(i)= beta_(0)+ beta_1 italic("Income")_(i)+ beta_2 italic("Income")^2_(i)+ u_i$] <eq-10.1>
+$ italic("TestScore")_(i)= beta_(0)+ beta_1 italic("Income")_(i)+ beta_2 italic("Income")^2_(i)+ u_i #<eq-10.1> $
 Здесь $Ex (italic("TestScore") vert italic("Income"))= beta_(0)+ beta_1 italic("Income")_(i)+ beta_2 italic("Income")^2_i$ --- квадратичная функция, а @eq-10.1 --- обычная множественная регрессия!
 
 Для тестирования нелинейности, то есть для тестирования следующего набора гипотез

@@ -43,10 +43,10 @@ $
 
 Уравнение @VAR-1 описывает VAR в *структурной форме*.
 Если $B$ невырождена, то есть обратима, то, домножив слева обе части @VAR-1 на $B^(-1)$ получим VAR в *приведенной форме*
-#eqnum[$
+$
   underbrace(B^(-1) B, I) Vect(y)_t & = underbrace(B^(-1) Gamma_0, Phi_0) + underbrace(B^(-1) Gamma_1, Phi_1) Vect(y)_(t - 1) + dots.h.c + underbrace(B^(-1) Gamma_p, Phi_p) Vect(y)_(t - p) + underbrace(B^(-1) Vect(epsilon)_t, Vect(v)_t) \
-  Vect(y)_t & = Phi_0 + Phi_1 Vect(y)_(t - 1) + dots.h.c + Phi_p Vect(y)_(t - p) + Vect(v)_t
-$] <VAR-2>
+  Vect(y)_t & = Phi_0 + Phi_1 Vect(y)_(t - 1) + dots.h.c + Phi_p Vect(y)_(t - p) + Vect(v)_t #<VAR-2>
+$
 
 Симс показал, что уравнения VAR можно оценивать по-отдельности при помощи обычного МНК, получая при этом состоятельные и асимптотически эффективные оценки.
 
