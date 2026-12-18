@@ -1,7 +1,7 @@
 DOCUMENT = "#set document(title: [{}])"
 
 LECTURE_HEADER = """
-#import "@local/neat-document:0.1.0": *
+#import "@local/neatballs:0.1.0": *
 #import "@preview/theorion:0.6.0": *
 #import "@preview/tschich:0.2.0": *
 #show: neat-document.with(margin: tschich-var(210mm, 297mm, 1 / 10), leading: 1em, size: 12pt)
@@ -26,7 +26,7 @@ BOOKLY_HEADER = """
   fonts: (
     size: 12pt,
     body: "Noto Serif",
-    math: "Noto Sans Math",
+    math: "Euler Math",
   ),
   title-page: book-title-page(
     subtitle: "{}",

@@ -15,10 +15,10 @@ $ Q = sum_(i=1)^N (y_i - beta_0 - beta_1 x_(1i) - beta_2 x_(2i) - beta_3 x_(3i))
 Минимизируем эту функцию по $beta_0, beta_1, beta_2, beta_3$.
 Найдем условия первого порядка:
 $
-  lr(frac(partial Q, partial beta_0)|)_(hat(hat(beta))_0, dots, hat(hat(beta))_3) & = -2 sum_(i=1)^N (y_i - hat(beta)_0 - hat(beta)_1 x_(1i) - hat(beta)_2 x_(2i) - hat(beta)_3 x_(3i)) && = 0 #<FOC0> \
-  lr(frac(partial Q, partial beta_1)|)_(hat(hat(beta))_0, dots, hat(hat(beta))_3) & = -2 sum_(i=1)^N (y_i - hat(beta)_0 - hat(beta)_1 x_(1i) - hat(beta)_2 x_(2i) - hat(beta)_3 x_(3i)) x_(1i) && = 0 #<FOC1> \
-  lr(frac(partial Q, partial beta_2)|)_(hat(hat(beta))_0, dots, hat(hat(beta))_3) & = -2 sum_(i=1)^N (y_i - hat(beta)_0 - hat(beta)_1 x_(1i) - hat(beta)_2 x_(2i) - hat(beta)_3 x_(3i)) x_(2i) && = 0 #<FOC2> \
-  lr(frac(partial Q, partial beta_3)|)_(hat(hat(beta))_0, dots, hat(hat(beta))_3) & = -2 sum_(i=1)^N (y_i - hat(beta)_0 - hat(beta)_1 x_(1i) - hat(beta)_2 x_(2i) - hat(beta)_3 x_(3i)) x_(3i) && = 0 #<FOC3> \
+  lr(frac(partial Q, partial beta_0)|)_(hat(beta)_0, dots, hat(beta)_3) & = -2 sum_(i=1)^N (y_i - hat(beta)_0 - hat(beta)_1 x_(1i) - hat(beta)_2 x_(2i) - hat(beta)_3 x_(3i)) && = 0 #<FOC0> \
+  lr(frac(partial Q, partial beta_1)|)_(hat(beta)_0, dots, hat(beta)_3) & = -2 sum_(i=1)^N (y_i - hat(beta)_0 - hat(beta)_1 x_(1i) - hat(beta)_2 x_(2i) - hat(beta)_3 x_(3i)) x_(1i) && = 0 #<FOC1> \
+  lr(frac(partial Q, partial beta_2)|)_(hat(beta)_0, dots, hat(beta)_3) & = -2 sum_(i=1)^N (y_i - hat(beta)_0 - hat(beta)_1 x_(1i) - hat(beta)_2 x_(2i) - hat(beta)_3 x_(3i)) x_(2i) && = 0 #<FOC2> \
+  lr(frac(partial Q, partial beta_3)|)_(hat(beta)_0, dots, hat(beta)_3) & = -2 sum_(i=1)^N (y_i - hat(beta)_0 - hat(beta)_1 x_(1i) - hat(beta)_2 x_(2i) - hat(beta)_3 x_(3i)) x_(3i) && = 0 #<FOC3> \
 $
 
 Из @FOC0 следует, что

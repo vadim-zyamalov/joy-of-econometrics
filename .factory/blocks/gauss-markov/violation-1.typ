@@ -106,10 +106,10 @@ $
 $ tilde(y)_i = beta_0 + beta_1 x_i + underbrace(u_i + omega_i, nu_i) $
 Отсюда имеем
 $
-  Ex (omega_i vert x_i) = 0 = > Ex (nu_i vert x_i) = Ex (u_i vert x_i) + Ex (omega_i vert x_i) = 0
+  Ex (omega_i vert x_i) = 0 => Ex (nu_i vert x_i) = Ex (u_i vert x_i) + Ex (omega_i vert x_i) = 0
 $
 То есть $hat(beta)_1$ — несмещенная оценка. Но
-$ Var (nu_i) = Var (u_i) + Var (omega_i)> Var (u_i) $
+$ Var (nu_i) = Var (u_i) + Var (omega_i) > Var (u_i) $
 То есть $hat(beta)_1$ — не эффективная оценка.
 
 = Смещение из-за одновременной причинности
